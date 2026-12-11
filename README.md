@@ -140,8 +140,11 @@ flowchart LR
 <br /><br />
 
 <!-- Contribution Heatmap -->
-<img src="https://ghchart.rshah.org/f59e0b/KorkanaRahul" width="90%" alt="KorkanaRahul Contribution Chart" />
+<!-- <img src="https://ghchart.rshah.org/f59e0b/KorkanaRahul" width="90%" alt="KorkanaRahul Contribution Chart" /> -->
 
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/KorkanaRahul/KorkanaRahul/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution Snake" />
 </div>
 
 ---
